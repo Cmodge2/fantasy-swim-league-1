@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Fantasy Swim League</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+  <header>
+    <h1>🏊 Fantasy NCAA Swim League</h1>
+  </header>
+
+  <main>
+    <section id="draft">
+      <h2>Draft Board</h2>
+      <input type="text" id="swimmer-name" placeholder="Swimmer Name">
+      <input type="text" id="school" placeholder="School">
+      <button onclick="addSwimmer()">Add to Draft</button>
+      <ul id="draft-list"></ul>
+    </section>
+
+    <section id="results">
+      <h2>Meet Results Input</h2>
+      <input type="text" id="result-name" placeholder="Swimmer Name">
+      <input type="number" id="result-points" placeholder="Points Earned">
+      <button onclick="addResult()">Submit Result</button>
+      <ul id="results-list"></ul>
+    </section>
+
+    <section id="leaderboard">
+      <h2>Leaderboard</h2>
+      <ul id="leaderboard-list"></ul>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
